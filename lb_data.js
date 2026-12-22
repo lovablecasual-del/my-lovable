@@ -3058,6 +3058,63 @@ window.__LB_OVERRIDE__ = {
         "mappedAt": "2026-10-31T14:21:38.768Z",
         "auto": true
       }
+    },
+    {
+      "id": "pmxyjb4qwt8m9",
+      "name": "ユイル・アンティーク　ヴェルヴェーヌ・デザンド・エ・バジリック・ドゥリュ",
+      "brand": "　ヴェルヴェーヌ・デザンド・エ・バジリック・ドゥリュ",
+      "cat": "beauty",
+      "sub": "スキンケア",
+      "price": 7260,
+      "rating": 0,
+      "reviews": 0,
+      "copy": "入浴やシャワー後に、足からデコルテ、かかとやひざ、ヒジをゆっくりとマッサージしながら、濡れたままのお肌にのばします。\n\n〈ユイル・アンティーク〉は、お肌にうるおいを与えるセサミ、アプリコット、ココナッツ、の天然オイルにオリーブオイルから抽出した植物性成分スクワレンを配合しています。\n\n植物由来成分97 %",
+      "points": [],
+      "tag": "",
+      "badge": "",
+      "rank": null,
+      "grad": "linear-gradient(150deg,#e9d9cf 0%,#d8bfb2 55%,#c7a594 100%)",
+      "imgs": [
+        "https://lovablecasual-del.github.io/my-lovable/assets/uploads/202612/1797933361440-m27ia.jpg",
+        "https://lovablecasual-del.github.io/my-lovable/assets/uploads/202612/1797933358901-aylp3.jpg"
+      ],
+      "shops": [
+        "rakuten",
+        "amazon",
+        "qoo10",
+        "tiktok"
+      ],
+      "links": {
+        "other": "https://buly1803.jp/products/huile-antique-verveine-des-andes-et-basilic-d-ulu"
+      },
+      "social": {
+        "ig": "",
+        "tiktok": "",
+        "youtube": ""
+      },
+      "spec": {},
+      "userReviews": [
+        {
+          "name": "ikkun",
+          "meta": "30代・乾燥肌",
+          "rating": 5,
+          "body": "私の肌の保湿には欠かせないアイテム♡\n\nプレゼントでいただいたのがきっかけで、すっかり気に入ってリピートしています！\n\n翌日もお肌がしっとりもちもちしているのがお気に入りのポイント❤︎\n\n香りはヴァーベナ＆バジル。\n\nレモンのような爽やかさとバジルのすっきりとしたグリーンノートに、ホワイトムスクの柔らかさが重なった、上品で洗練された香り。\n\n自分へのご褒美にはもちろん、大切な方へのプレゼントにもおすすめです♡"
+        }
+      ],
+      "tags": [
+        "ボディケア",
+        "ギフト"
+      ],
+      "badges": [],
+      "repeatPurchase": false,
+      "status": "published",
+      "order": 45,
+      "publishedAt": "2026-12-22T10:01:49.256Z",
+      "updatedAt": "2026-12-22T10:01:49.256Z",
+      "_rev": 1,
+      "_edited": true,
+      "catManual": true,
+      "categoryMeta": {}
     }
   ],
   "CATEGORIES": [
@@ -3219,10 +3276,10 @@ window.__LB_OVERRIDE__ = {
     }
   },
   "NAVIMGS": {
-    "beauty": "https://lovablecasual-del.github.io/my-lovable/assets/uploads/202611/1793598047567-va6fg.png",
-    "fashion": "https://lovablecasual-del.github.io/my-lovable/assets/uploads/202611/1793598049310-zhg9v.png",
-    "lifestyle": "https://lovablecasual-del.github.io/my-lovable/assets/uploads/202611/1793598050944-nm6ht.png",
-    "travel": "https://lovablecasual-del.github.io/my-lovable/assets/uploads/202611/1793598052583-pcwif.png"
+    "beauty": "https://lovablecasual-del.github.io/my-lovable/assets/uploads/202612/1797933711243-2t2z0.png",
+    "fashion": "https://lovablecasual-del.github.io/my-lovable/assets/uploads/202612/1797933714165-hm3fm.png",
+    "lifestyle": "https://lovablecasual-del.github.io/my-lovable/assets/uploads/202612/1797933716714-zls6x.png",
+    "travel": "https://lovablecasual-del.github.io/my-lovable/assets/uploads/202612/1797933719597-ssjge.png"
   },
   "CATIMGS": {},
   "TIKTOK": [
